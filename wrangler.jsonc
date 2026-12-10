@@ -3,5 +3,12 @@
   "name": "restaurant-ai-platform",
   "main": "src/index.js",
   "compatibility_date": "2026-12-10",
-  "workers_dev": true
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "restaurant_ai_db",
+      "database_id": "794f707a-2f51-4bf8-a18f-7602d5698899"
+    }
+  ]
 }
