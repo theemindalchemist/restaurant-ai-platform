@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "restaurant-ai-platform",
+  "name": "restaurant-ai-platform-v2",
   "main": "src/index.js",
   "compatibility_date": "2026-12-10",
   "workers_dev": true,
