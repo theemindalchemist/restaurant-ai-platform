@@ -1,3 +1,4 @@
+import { handleAuth } from "./auth.js";
 const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
