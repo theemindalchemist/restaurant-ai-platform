@@ -253,6 +253,8 @@ if(!isKitchen) loadMenu();
 
 export default {
   async fetch(request, env) {
+    const authResponse = await handleAuth(request, env);
+if (authResponse) return authResponse;
     const url = new URL(request.url);
     const json = (data, status=200) =>
       Response.json(data, {status, headers:{"Cache-Control":"no-store"}});
